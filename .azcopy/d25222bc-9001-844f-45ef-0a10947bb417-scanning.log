@@ -1,0 +1,67 @@
+2026/02/05 08:58:34 AzcopyVersion  10.30.0~preview.1
+2026/02/05 08:58:34 OS-Environment  linux
+2026/02/05 08:58:34 OS-Architecture  amd64
+2026/02/05 08:58:34 Log times are in UTC. Local time is 5 Feb 2026 08:58:34
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/8.717829ms, OpTime=40.507541ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/server?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e52360-301e-0060-0c7d-96e6e0000000]
+
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/4.771804ms, OpTime=4.841625ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&maxresults=1&prefix=server%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e52369-301e-0060-137d-96e6e0000000]
+
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/4.167641ms, OpTime=4.192217ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/server?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e5236c-301e-0060-167d-96e6e0000000]
+
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/6.567634ms, OpTime=6.666991ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e52370-301e-0060-1a7d-96e6e0000000]
+
+2026/02/05 08:58:34 File .env was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File .gitignore was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File Untitled-1.json was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File doc.txt was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File package-lock.json was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File package.json was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/4.948536ms, OpTime=4.996025ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e5237c-301e-0060-267d-96e6e0000000]
+
+2026/02/05 08:58:34 File src/app.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/5.136338ms, OpTime=5.160523ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2Fconstants%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e52384-301e-0060-2e7d-96e6e0000000]
+
+2026/02/05 08:58:34 File src/constants/taskConstants.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/10.109401ms, OpTime=15.529852ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2Fcontrollers%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [91e5238b-301e-0060-357d-96e6e0000000]
+
+2026/02/05 08:58:34 File src/controllers/TaskController.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File src/controllers/TeamController.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File src/controllers/UserController.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/6.039803ms, OpTime=16.587476ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2Fdatabase%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [86ede6d0-901e-0079-2a7d-96665b000000]
+
+2026/02/05 08:58:34 File src/database/task_management.db was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/7.387222ms, OpTime=22.001636ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2Froutes%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [3297cd1b-001e-006b-097d-961d8b000000]
+
+2026/02/05 08:58:34 File src/routes/index.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/7.571869ms, OpTime=22.715776ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2Fdb%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [610048a1-d01e-0025-5e7d-963303000000]
+
+2026/02/05 08:58:34 File src/db/knex.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File src/db/migrations.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 ==> REQUEST/RESPONSE (Try=1/9.062235ms, OpTime=23.751239ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75?comp=list&delimiter=%2F&include=metadata&prefix=server%2Fsrc%2Fmodels%2F&restype=container&se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [18bb64a4-901e-0024-417d-966cdf000000]
+
+2026/02/05 08:58:34 File src/models/task.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File src/models/team.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:34 File src/models/user.js was overwritten because the source is more recent than the destination
+2026/02/05 08:58:36 Closing Log

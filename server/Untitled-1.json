@@ -1,0 +1,223 @@
+{
+    "steps": [
+        {
+            "flag": "current",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/01_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Instructions",
+            "instructions": "## Workspace Navigation and Task Execution Guide\r\r1) Using the Left Sidebar:\r\r- The left sidebar contains the following tools:\r\r  - Terminal\r\r  - Preview\r\r  - API Tool \r\r  - Database \r\r\r- Use each tool only as required by the instructions.\r\r2) Executing Commands:\r\r- You must enter the full command in the terminal exactly as provided.\r\r- Ensure the command includes the correct Method, URL, Body, Headers, and Params as mentioned in the instructions.\r\r3) Creating Files and Folders:\r\r- Use the Create File or Create Folder icons on the left sidebar to add files and folders as needed.\r\r4) Using the Header Options:\r\r- At the top, you will find the following buttons:\r\r  - Next Step\r\r  - Instructions\r\r  - Reference\r\r- Open the Instructions tab to view the current task.\r\r5) Copying the Required Code:\r\r- In the Instructions tab, click the copy icon to reveal code blocks.\r\r- Use the first code block and implement it in the exact file specified in the instructions.\r\r- Writing code in the wrong file will prevent the task from progressing.\r\r6) If the terminal appears to be blank/black, press Enter to display the current path.\r\r7) Submitting the Step:\r\r- Once you have entered the required data, click the Next Step button located above the instructions panel. The system will then validate the input. If the data is correct, you will proceed to the next step. If any discrepancies are found, you will have the opportunity to revise the input and resubmit.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/02_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Project Directory",
+            "action_type": "terminal",
+            "instructions": "## Setting Up the Project Directory\r\rStep 1: Navigate to the Parent Directory\r\r- Open your terminal and move to the location where you want to create your project.\r\rStep 2: Select the Project Folder\r- The project folder is already in the container\r- To navigate into the project folder, run the following command in the terminal.\r\r- In the terminal at the location aivagam_user$, run the following command:\r\r```bash\rcd logistic-server\r```\r- This command changes the current directory to logistic-server, where your backend project files are located.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/03_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Project Initialization",
+            "action_type": "terminal",
+            "instructions": "# Initialize the Project\r\r- Run the following command to create a package.json file:\r\r- In the terminal at the location aivagam_user:~/logistic-server$, run the following command:\r\r```bash\rnpm init -y\r```\r- This will generate a package.json file, which manages project dependencies and metadata.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/04_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Install Dependencies",
+            "action_type": "terminal",
+            "instructions": "# Install Dependencies \r\r- Run the following command to install all required dependencies at once:\r\r- In the terminal at the location aivagam_user:~/logistic-server$, run the following command:\r\r```bash\rnpm install express axios cors dotenv\r```\r\r**express** → Web framework for building APIs and handling HTTP requests.\r\r**axios** → Promise-based HTTP client for making requests to external APIs.\r\r**cors** → Middleware to enable cross-origin requests between the frontend and backend.\r\r**dotenv** → Loads environment variables from a `.env` file into `process.env`.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/05_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "NodeJS Project File Structure",
+            "instructions": "## Node.js Project Structure\n\n### Create Project Files in Your Code Editor\nUse the folder/file icons in the left-side Explorer Panel to create the following inside `logistic-server`:\n\n### Files to Create:\n- `server.js`\n- `vercel.json`\n- `.env`\n- `routes/flights.js`\n\n### Final Structure:\n```bash\n/logistic-server\n│── routes/\n│   ├── flights.js\n│── server.js\n│── vercel.json\n│── .env\n```\n\n### Purpose of Each File:\n- `server.js`: Entry point of your Express server.\n- `vercel.json`: Defines how the project is deployed on Vercel.\n- `.env`: Stores environment variables securely.\n- `routes/flights.js`: Contains route definitions for flight-related API requests.\n\n### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/06_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Flight API Server Setup",
+            "instructions": "## Server Setup\n\n- Navigate to the following file path `server.js` by clicking on that file:\n\n```bash\nlogistic-server/\n│-- server.js\n```\n\n- In the above file location, add the following code:\n\n## server.js\n```javascript\nimport express from \"express\";\nimport cors from \"cors\";\nimport flightRoutes from \"./routes/flights.js\";\n\nconst app = express();\n\n// Enable CORS for your client URL (or '*' for all origins)\napp.use(\n  cors({\n    origin: \"*\",\n    methods: [\"GET\", \"POST\"]\n  })\n);\n\napp.use(express.json());\n\napp.use(\"/api/flights\", flightRoutes);\n\napp.get(\"/\", (req, res) => {\n  res.send(\"Server is running!\");\n});\n\nexport default app;\n```\n\n- `server.js` is the main entry point of your Node.js application. It initializes the server, sets up middleware, and connects your flight routes.\n\nHere is the code explanation:\n\n## Import Required Modules & Setup Middleware\n```javascript\nimport express from \"express\";\nimport cors from \"cors\";\n\nconst app = express();\n```\n- Imports express (web framework) and cors (to handle cross-origin requests).\n- Initializes the express app.\n\n```javascript\napp.use(\n  cors({\n    origin: \"*\",\n    methods: [\"GET\", \"POST\"]\n  })\n);\napp.use(express.json());\n```\n- Enables CORS for your client URL.\n- Configures the app to parse JSON requests.\n\n## Define Routes\n```javascript\nimport flightRoutes from \"./routes/flights.js\";\napp.use(\"/api/flights\", flightRoutes);\n```\n- Imports the **flightRoutes** router from `routes/flights.js`.\n- Registers `/api/flights` as the base path for all flight-related routes.\n\n## Root Endpoint\n```javascript\napp.get(\"/\", (req, res) => {\n  res.send(\"Server is running!\");\n});\n```\n- Adds a simple root route to verify the server is running.\n\n### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": false
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/07_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Flight Routes Setup",
+            "instructions": "## Flight Routes Setup\n\n- Navigate to the following file path `routes/flights.js` by clicking on that file:\n\n```bash\nlogistic-server/\n│-- routes/\n    │-- flights.js\n```\n\n- In the above file location, add the following code:\n\n## flights.js\n```javascript\nimport express from \"express\";\nimport axios from \"axios\";\n\nconst router = express.Router();\nconst API_KEY = process.env.AVIATIONSTACK_KEY;\nconst API_URL = \"http://api.aviationstack.com/v1/flights\";\n\nconsole.log(\"API Key:\", process.env.AVIATIONSTACK_KEY);\n\nif (!API_KEY) {\n  console.error(\"Missing AVIATIONSTACK_KEY in environment variables\");\n}\n\nrouter.get(\"/arrival\", async (req, res) => {\n  const { airport } = req.query;\n  if (!airport) return res.status(400).json({ error: \"Airport code required\" });\n\n  try {\n    const response = await axios.get(API_URL, {\n      params: { access_key: API_KEY, arr_iata: airport, limit: 50 }\n    });\n    res.set(\"Access-Control-Allow-Origin\", \"*\");\n    res.json(response.data);\n  } catch (err) {\n    console.error(\"Error fetching arrivals:\", err.message);\n    res.set(\"Access-Control-Allow-Origin\", \"*\");\n    res.status(500).json({ error: \"Failed to fetch arrival data\" });\n  }\n});\n\nrouter.get(\"/departure\", async (req, res) => {\n  const { airport } = req.query;\n  if (!airport) return res.status(400).json({ error: \"Airport code required\" });\n\n  try {\n    const response = await axios.get(API_URL, {\n      params: { access_key: API_KEY, dep_iata: airport, limit: 50 }\n    });\n    res.set(\"Access-Control-Allow-Origin\", \"*\");\n    res.json(response.data);\n  } catch (err) {\n    console.error(\"Error fetching departures:\", err.message);\n    res.set(\"Access-Control-Allow-Origin\", \"*\");\n    res.status(500).json({ error: \"Failed to fetch departure data\" });\n  }\n});\n\nexport default router;\n```\n\n- `flights.js` defines routes for handling flight-related API requests with proper CORS headers.\n- It uses the **AviationStack API** to fetch arrival and departure information based on airport IATA codes.\n\n### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": false
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/08_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Environment Setup & Get API Key",
+            "instructions": "## Environment Setup & Get Your AviationStack API Key\n\n### Steps to Get API Key\n- Step 1: Go to [AviationStack Free Signup](https://aviationstack.com/signup/free).\n- Step 2: If you don’t have an account, click on **Sign Up** and create a free account. If you already have an account, click on **Login**.\n- Step 3: After logging in, go to the **Dashboard**.\n- Step 4: Look for your **API Key** displayed in the dashboard.\n- Step 5: Copy the API Key.\n\n### Steps to Configure Environment Variables\n- Step 1: Open the `.env` file inside the `logistic-server` folder.\n- Step 2: Paste your AviationStack API key in the following format:\n  ```bash\n  AVIATIONSTACK_KEY=your_api_key_here\n  ```\n- Step 3: Save the `.env` file.\n\n### Why `.env` File?\n- Keeps sensitive information (like API keys) safe.\n- Makes it easier to configure environment-specific settings.\n- Allows you to change keys without modifying your source code.\n\n### Important Note\n- The free API key has **limited requests per month**.\n- If you run out of requests, you can use a different email (like Gmail or any other) to create a new account and get a fresh API key.\n- Follow the same steps to update the `.env` file with the new key and continue using it.\n\n### Final `.env` File Content\n```bash\nAVIATIONSTACK_KEY=your_api_key_here\n```\n\n### Test Your Setup\n- You can confirm the values are being loaded by adding this in `flights.js` or `server.js` temporarily:\n  ```javascript\n  console.log('API Key:', process.env.AVIATIONSTACK_KEY);\n  ```\n- You should see your API key printed in the terminal (do not share it publicly).\n\n### Click on `Next Step` Button to proceed to the next step where you will use this API key in your server."
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/09_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Vercel Deployment Configuration",
+            "instructions": "## Vercel Configuration\r\r- Navigate to the following file path vercel.json by clicking on that file\r\r```\r/logistic-server\r│── vercel.json\r```\r- In the above file location, add the following code:\r\r## vercel.json\r```javascript\r{\r  \"version\": 2,\r  \"builds\": [\r    { \"src\": \"server.js\", \"use\": \"@vercel/node\" }\r  ],\r  \"routes\": [\r    { \"src\": \"/(.*)\", \"dest\": \"server.js\" }\r  ]\r}\r```\r\r## Define Build Configuration\r- The \"builds\" section tells Vercel to use server.js as the entry point for a Node.js application.\r- \"use\": \"@vercel/node\" ensures that Vercel deploys it as a Node.js server.\r## Set Up Routing\r- The \"routes\" section redirects all incoming requests (\"/(.*)\" means all paths) to server.js, allowing it to handle all requests dynamically.\r## Enable Deployment\r- This configuration allows server.js to function as a backend API or serverless function when deployed on Vercel.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": false
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/10_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Login to Vercel",
+            "action_type": "terminal",
+            "instructions": "###  Login to Vercel\r\r-  Sign In to Vercel (if not already signed in):\r\r- Open your browser and go to https://vercel.com.\r\r- Click on \"Sign Up\" (top right corner).\r\r- Choose a sign-up method (GitHub, GitLab, Bitbucket, or email).\r\r- Complete the sign-up process and authorize access to your Git provider if needed.\r\rOnce signed up, you're ready to proceed with the deployment steps.\r\r\r\r-  Run the following command in the terminal \r\r   ```bash\r     vercel login <your-email-id>\r   ```\r\rlike this `vercel login demo@example.com` \r\r- After running the command, press the `Next Step` Button at top right to move to the next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/11_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Deploy Your Project",
+            "action_type": "terminal",
+            "instructions": "## Deploy Your Project\r\r- In the terminal at the location aivagam_user:~/logistic-server$, run the following command:\r\r```bash\rvercel \r```\r\r- After entering the command, press the `Next Step` Button.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/12_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Steps to Deploy a Project on Vercel",
+            "instructions": "### Steps to Deploy a Project on Vercel\r\n\r\n- Vercel will ask a series of questions:\r\n\r\n  - Set up and deploy \"logistic-server\"? → Press Y (Yes)\r\n  - Which scope do you want to deploy to? → Select your Vercel account.\r\n  \r\n     Use down arrow to select your vercel account and press Enter \r\n  - Link to an existing project? → Select N (No, create a new project).\r\n  - What's your project's name? → Press Enter to use default or type a name.\r\n  - In which directory is your code located? →  Enter ./ (for the current directory ./).\r\n  - Want to use the default Deployment Protection settings? (Vercel Authentication: Standard Protection) → Press N (No).\r\n  - What setting do you want to use for Vercel Authentication? → Use arrow keys to select **standard** (Standard Protection recommended) and press Enter.\r\n\r\n  `NOTE` : If Vercel deploys right after asking for the code directory, just wait for it to finish and click `Next Step` button at top right to move to the next step.\r\n\r\n  If it does ask the remaining questions, please follow the instructions provided and proceed accordingly.\r\n  - Want to override the settings? → Choose N (No, keep default settings).\r\n  - Install Vercel's CLI? → Choose Y if prompted.\r\n  - Deploy now? → Press Y (Yes) to deploy.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/13_logistic_server.mp3",
+            "exp_inp": "",
+            "timeline": "Add API Key in Vercel Project Environment Variables",
+            "instructions": "## Ensure API Key is Set in Vercel\n\nMake sure you have added your **AVIATIONSTACK_KEY** in your Vercel project’s environment variables.\n\n### Steps:\n1. Open [Vercel](https://vercel.com) and go to your project.\n2. Click on the **three dots (⋮)** next to the project you deployed.\n3. Select **Settings**.\n4. Go to **Environment Variables**.\n5. Add a new variable:\n   - **Key**: `AVIATIONSTACK_KEY`\n   - **Value**: your actual API key (from AviationStack Dashboard).\n6. Click **Save**.\n7. Click on **Redeploy** so your project picks up the new environment variable.\n\n### Important\n- Without adding the key in Vercel, your deployed project won’t be able to call the AviationStack API successfully.\n\n### Click on `Next Step` Button to proceed once you’ve updated your environment variables."
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/14_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Ensure Correct Package Configuration",
+            "instructions": "## Add `type: module` in package.json\n\n- Open your `package.json` file.\n- If not already present, add the following line at the top level:\n```json\n\"type\": \"module\"\n```\n\nThis is required because your code uses ES Modules (`import/export`). Without it, Vercel may crash during deployment."
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/15_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Deploy in Production Mode",
+            "action_type": "terminal",
+            "instructions": "## Deploy in Production Mode\r\r- In the terminal at the location aivagam_user:~/logistic-server$, run the following command:\r\r```bash\rvercel --prod\r```\r- After entering the command, press the `Next Step` Button\r- This command is used to deploy the project in vercel",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/16_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Test API Endpoints in API tool After Deployment",
+            "action_type": "api",
+            "instructions": "## Steps to Check Flight API Endpoint in API tool after Deployment\n\nAfter deploying, Vercel provides a preview URL (for example):\nhttps://your-logistics-app.vercel.app\n\n### Test the API\n\n1. Launch API testing tool.\n2. Set the **HTTP Method** to `GET`.\n3. Endpoint :\n```\nhttps://your-logistics-app.vercel.app/api/flights/arrival?airport=BLR\n```\n\n### Expected Response (Success)\n```json\n{\n  \"pagination\": { ... },\n  \"data\": [\n    {\n      \"flight_date\": \"2025-08-20\",\n      \"flight_status\": \"landed\",\n      \"departure\": { ... },\n      \"arrival\": { ... },\n      \"airline\": { ... },\n      \"flight\": { ... }\n    }\n  ]\n}\n```\n\n- **Possible Errors**\n\n  400 Bad Request → If `airport` query parameter is missing.\n\n  500 Internal Server Error → If API key is missing or AviationStack request fails.\n\n### Click on `Next Step` Button to proceed to next step."
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/17_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Create Repository in GitHub",
+            "instructions": "## Create a Repository on GitHub & Generate a PAT Token\r\n\r\n### Create a Repository\r\n\r\n1) Go to GitHub and log in with your account.\r\n\r\n2) Click on the `New` button to create New Repository.\r\n\r\n3) Enter a repository name (e.g., demo-server).\r\n- Type a name for your repo, for example:\r\ndemo-server\r\n\r\n- Description:\r\n  - Add a short summary of what your project does.\r\n\r\n4) Select Public or Private (as needed).\r\n- Public – Anyone can see this repo.\r\n\r\n- Private – Only you (and collaborators you invite) can access it.\r\n\r\n5) Click Create repository.\r\n\r\n6) Once the repo is created, GitHub will take you to the repo page.\r\n\r\n- You’ll see a URL like this (e.g., https://github.com/your-username/demo-server.git):\r\n\r\n### Generate a Personal Access Token (PAT)\r\n\r\n1. Log in to your GitHub account.\r\n\r\n2. Open Settings\r\n- Click your profile picture in the top-right corner.\r\n\r\n- From the dropdown menu, select \"Settings\".\r\n\r\n3. Go to Developer Settings\r\n- On the left sidebar, scroll to the bottom.\r\n\r\n- Click on \"Developer settings\".\r\n\r\n4. Access Personal Access Tokens\r\n- In Developer Settings, click:\r\n\r\n  - \"Personal access tokens\"\r\n\r\n  - Then click \"Tokens (classic)\" under it.\r\n\r\n5. Generate New Token\r\n- Click the \"Generate new token (classic)\" button.\r\n\r\n- You may be prompted to re-enter your password for security.\r\n\r\n6. Token Details\r\n- Note: Give your token a name (e.g., GitHub Push Token).\r\n\r\n- Expiration: Choose token validity:\r\n\r\n  - 30 days, 60 days, 90 days, or\r\n\r\n  - No expiration.\r\n\r\n7. Set Permissions (Scopes)\r\n- Scroll to the list of scopes (permissions).\r\n\r\n- Check the box for repo to allow full access to your repositories (read/write).\r\n\r\n  - This is needed if you want to clone, push, or pull private repos.\r\n\r\n8. Generate the Token\r\n- Scroll down and click the \"Generate token\" button.\r\n\r\n9. Copy the Token\r\n- Your token will be shown once only.\r\n\r\n- Copy it immediately and store it somewhere secure (like a password manager).\r\n\r\n  - You’ll use this token as your password when pushing via HTTPS.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/18_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Set Up Git Locally",
+            "action_type": "terminal",
+            "instructions": "## Set Up Git Locally \r\n- Open Terminal & Navigate to Project Folder\r\n\r\n- In the terminal at the location `aivagam_user:~/demo-server$`, run the following command:\r\n\r\n### Initialize Git\r\n```bash\r\ngit init\r\n```\r\n\r\n**Note**: Whenever you save progress, you will need to run the `git init` command again to reinitialize the repository.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/19_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Config UserName in GitHub",
+            "action_type": "terminal",
+            "instructions": "## Configure Git Username\r\n\r\n- In the terminal at the location aivagam_user:~/demo-server$, run the command:\r\n\r\nExample:\r\n```bash\r\ngit config --global user.name \"Your Name\"\r\n```\r\n\r\nExplanation:\r\n- This command sets your Git username globally on your system.\r\n\r\n- \"Your Name\" should be replaced with your actual GitHub username.\r\n- Your GitHub username should be enclosed in double quotes (\").\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/20_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Config UserEmail in GitHub",
+            "action_type": "terminal",
+            "instructions": "## Configure Git Email\r\n\r\n- In the terminal at the location aivagam_user:~/demo-server$, run the command:\r\n\r\nExample:\r\n```bash\r\ngit config --global user.email \"your-email@example.com\"\r\n```\r\n\r\nExplanation:\r\n- This command sets your Git email globally on your system.\r\n\r\n- Replace \"your-email@example.com\" with your GitHub-registered email.\r\n\r\n- Your email should be enclosed in double quotes (\").\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/21_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Add a Remote Repository in Git",
+            "action_type": "terminal",
+            "instructions": "## Add a Remote Repository in Git\n\n- In the terminal at the location `aivagam_user:~/demo-server$`, run the command:\n\nExample:\n```bash\ngit remote add origin https://<PERSONAL_ACCESS_TOKEN>@github.com/<Username>/demo-server.git\n```\n\n- `git remote` → Manages remote connections in Git.\n- `add` → Adds a new remote repository.\n- `origin` → The name given to the remote repository (default is origin).\n\n### Get Your GitHub Info\n- Replace `<PERSONAL_ACCESS_TOKEN>` with your GitHub token. You can create one at https://github.com/settings/tokens\n- Replace `<Username>` with your GitHub username.\n- Replace `<repo>` with the repository name (e.g., `demo-server`).\n\n- This command links your local Git project to the remote GitHub repository using a token-based authentication method.\n\n### Click on `Next Step` to proceed.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/22_logistic_server.mp3",
+            "exp_inp": "git branch -M main",
+            "timeline": "Change the Branch",
+            "action_type": "terminal",
+            "instructions": "## Change branch to main\r\r- In the terminal at the location aivagam_user:~/demo-server$, run the following command:\r\r```bash\rgit branch -M main\r```\r\r### Explanation:\r- git branch: Used to work with branches.\r\r- -M: Means \"move/rename the branch\", even if the target branch name (main) already exists.\r\r- main: The new name you want to give to your current branch.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/23_logistic_server.mp3",
+            "exp_inp": "^git add .$",
+            "timeline": "Stage the files",
+            "action_type": "terminal",
+            "instructions": "## Add All Files to Staging in Git\r\r- In the terminal at the location aivagam_user:~/demo-server$, run the following command:\r\r```bash\rgit add .\r```\r\r### Explanation:\r- git add → Adds files to the staging area (prepares them for commit).\r\r- . → Represents all modified and new files in the current directory.\r\r### Use Case:\r\r- This command stages all new, modified, or deleted files for the next commit.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/24_logistic_server.mp3",
+            "exp_inp": "^git commit -m [\"'](.+)[\"']$",
+            "timeline": "Commit the changes",
+            "action_type": "terminal",
+            "instructions": "## Commit the Changes \r\r- In the terminal at the location aivagam_user:~/demo-server$, run the following command:\r\r```bash\rgit commit -m \"<your commit message>\"\r```\r- After staging your changes (using git add), you need to commit them with a meaningful message\r\r- Replace \"Your commit message here\" with something meaningful like \"Fixed navbar alignment\" or \"Implemented user authentication\".\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/25_logistic_server.mp3",
+            "exp_inp": "git push -u origin main",
+            "timeline": "Push The Code",
+            "action_type": "terminal",
+            "instructions": "## Push Code to GitHub and Set Upstream Branch\r\r- In the terminal at the location aivagam_user:~/demo-server$, run the following command:\r\r```bash\rgit push -u origin main\r```\r\r### Explanation:\r- git push → Pushes committed changes to the remote repository.\r\r- -u (or --set-upstream) → Sets the upstream branch, linking the local main branch to the remote main branch.\r\r- origin → The name of the remote repository (default is origin).\r\r- main → The branch being pushed to GitHub (replace with the actual branch name if different).\r\r## Use Case:\r- This command pushes all committed changes to the main branch of your GitHub repository.\r\r- The -u flag ensures future git push commands can be executed without specifying the remote and branch (simply git push will work).\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        },
+        {
+            "flag": "next",
+            "voice": "https://topos.azureedge.net/media/fullstack_logistics/voice/logistic_server/26_logistic_server.mp3",
+            "exp_inp": {},
+            "timeline": "Verify on Github",
+            "instructions": "### Verify on GitHub\r\n\r\n1) Go to your GitHub repository page https://github.com/your-username/demo-server.\r\n\r\n2) Refresh the page to see the uploaded code.\r\r### Click on `Next Step` Button to proceed to next step.",
+            "skip_verification": true
+        }
+    ]
+}

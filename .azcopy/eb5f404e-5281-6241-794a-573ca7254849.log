@@ -1,0 +1,258 @@
+2026/02/05 08:58:32 AzcopyVersion  10.30.0~preview.1
+2026/02/05 08:58:32 OS-Environment  linux
+2026/02/05 08:58:32 OS-Architecture  amd64
+2026/02/05 08:58:32 Log times are in UTC. Local time is 5 Feb 2026 08:58:32
+2026/02/05 08:58:32 ISO 8601 START TIME: to copy files that changed before or after this job started, use the parameter --include-before=2026-02-05T08:58:27Z or --include-after=2026-02-05T08:58:27Z
+2026/02/05 08:58:32 Any empty folders will not be processed, because source and/or destination doesn't have full folder support
+2026/02/05 08:58:32 Job-Command sync /home/aivagam_user/client https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client?se=2026-02-05t09%3A08%3A29z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05t08%3A57%3A29z&sv=2025-05-05 --delete-destination=true --exclude-path node_modules 
+2026/02/05 08:58:32 Number of CPUs: 1
+2026/02/05 08:58:32 Max file buffer RAM 0.500 GB
+2026/02/05 08:58:32 Max concurrent network operations: 32 (Based on number of CPUs. Set AZCOPY_CONCURRENCY_VALUE environment variable to override)
+2026/02/05 08:58:32 Check CPU usage when dynamically tuning concurrency: true (Based on hard-coded default. Set AZCOPY_TUNE_TO_CPU environment variable to true or false override)
+2026/02/05 08:58:32 Max concurrent transfer initiation routines: 64 (Based on hard-coded default. Set AZCOPY_CONCURRENT_FILES environment variable to override)
+2026/02/05 08:58:32 Max enumeration routines: 16 (Based on hard-coded default. Set AZCOPY_CONCURRENT_SCAN environment variable to override)
+2026/02/05 08:58:32 Parallelize getting file properties (file.Stat): false (Based on AZCOPY_PARALLEL_STAT_FILES environment variable)
+2026/02/05 08:58:32 Max open files when downloading: 1048152 (auto-computed)
+2026/02/05 08:58:32 Final job part has been created
+2026/02/05 08:58:32 Final job part has been scheduled
+2026/02/05 08:58:32 INFO: [P#0-T#2] Starting transfer: Source "/home/aivagam_user/client/eslint.config.js" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/eslint.config.js". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#3] Starting transfer: Source "/home/aivagam_user/client/index.html" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/index.html". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#6] Starting transfer: Source "/home/aivagam_user/client/vite.config.js" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/vite.config.js". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#7] Starting transfer: Source "/home/aivagam_user/client/public/vite.svg" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/public/vite.svg". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#8] Starting transfer: Source "/home/aivagam_user/client/src/App.css" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/App.css". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#10] Starting transfer: Source "/home/aivagam_user/client/src/index.css" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/index.css". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#12] Starting transfer: Source "/home/aivagam_user/client/src/api/api.js" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/api/api.js". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#13] Starting transfer: Source "/home/aivagam_user/client/src/assets/react.svg" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/assets/react.svg". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#0] Starting transfer: Source "/home/aivagam_user/client/.gitignore" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/.gitignore". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#1] Starting transfer: Source "/home/aivagam_user/client/README.md" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/README.md". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#4] Starting transfer: Source "/home/aivagam_user/client/package-lock.json" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/package-lock.json". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#5] Starting transfer: Source "/home/aivagam_user/client/package.json" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/package.json". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#9] Starting transfer: Source "/home/aivagam_user/client/src/App.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/App.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#11] Starting transfer: Source "/home/aivagam_user/client/src/main.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/main.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#14] Starting transfer: Source "/home/aivagam_user/client/src/components/Button.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/Button.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#15] Starting transfer: Source "/home/aivagam_user/client/src/components/Dashboard.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/Dashboard.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#16] Starting transfer: Source "/home/aivagam_user/client/src/components/Navbar.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/Navbar.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#17] Starting transfer: Source "/home/aivagam_user/client/src/components/TaskList.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/TaskList.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#18] Starting transfer: Source "/home/aivagam_user/client/src/components/TeamList.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/TeamList.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#19] Starting transfer: Source "/home/aivagam_user/client/src/components/UserList.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/UserList.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 INFO: [P#0-T#20] Starting transfer: Source "/home/aivagam_user/client/src/pages/Home.jsx" Destination "https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/pages/Home.jsx". Specified chunk size 8388608
+2026/02/05 08:58:32 ==> REQUEST/RESPONSE (Try=1/7.522205ms, OpTime=26.722106ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2FREADME.md?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [58014f35-c01e-004b-147d-96662c000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/10.918878ms, OpTime=30.328403ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fapi%2Fapi.js?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [9f891740-e01e-002e-317d-96c868000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/10.995352ms, OpTime=31.933425ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Findex.css?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5dbfad2-c01e-0074-737d-96ae8f000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/11.236075ms, OpTime=32.007314ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2F.gitignore?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [b2fc10be-401e-006a-577d-964257000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/12.785542ms, OpTime=32.563788ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Findex.html?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [dc1735d8-e01e-004c-067d-960a4f000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/11.923143ms, OpTime=33.005637ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Feslint.config.js?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [fae8579d-c01e-0006-617d-96a9c0000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/12.026508ms, OpTime=32.742253ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2FApp.css?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [cc5cab44-901e-0056-5c7d-966b90000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/10.965686ms, OpTime=32.952437ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fpublic%2Fvite.svg?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [96d8584a-a01e-0010-1a7d-965f17000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/8.155494ms, OpTime=35.1925ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fassets%2Freact.svg?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [58014f4c-c01e-004b-2a7d-96662c000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/21.365822ms, OpTime=37.774956ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fvite.config.js?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [af9d159b-601e-0042-247d-9623ff000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/8.18015ms, OpTime=38.440936ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fpackage.json?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [9f891751-e01e-002e-417d-96c868000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/8.001905ms, OpTime=39.769549ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2FApp.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5dbfade-c01e-0074-7d7d-96ae8f000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/8.323268ms, OpTime=40.450507ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FDashboard.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [fae857ad-c01e-0006-707d-96a9c0000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/9.229689ms, OpTime=41.088124ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fmain.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [b2fc10cc-401e-006a-647d-964257000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/10.997006ms, OpTime=41.498605ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fpackage-lock.json?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [a30f571e-801e-0038-6f7d-963ebf000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/9.203931ms, OpTime=41.577432ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FTaskList.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [96d85858-a01e-0010-277d-965f17000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/10.05572ms, OpTime=42.3061ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FNavbar.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [cc5cab56-901e-0056-6c7d-966b90000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/10.821436ms, OpTime=42.815495ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FButton.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [dc1735e8-e01e-004c-157d-960a4f000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/8.113454ms, OpTime=42.83946ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FTeamList.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [58014f52-c01e-004b-307d-96662c000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/4.369149ms, OpTime=17.525757ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2FREADME.md?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5dbfae6-c01e-0074-047d-96ae8f000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#1] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/README.md
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/4.156019ms, OpTime=13.774096ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Findex.css?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [b2fc10d8-401e-006a-707d-964257000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/4.905044ms, OpTime=15.509333ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fapi%2Fapi.js?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [fae857b6-c01e-0006-797d-96a9c0000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#12] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/api/api.js
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/7.348319ms, OpTime=45.453004ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fpages%2FHome.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [9f89175f-e01e-002e-4e7d-96c868000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#10] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/index.css
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/8.980592ms, OpTime=45.869315ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   PUT https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FUserList.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [af9d15bc-601e-0042-437d-9623ff000000]
+
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/4.878915ms, OpTime=14.456778ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2F.gitignore?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [a30f572d-801e-0038-7d7d-963ebf000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#0] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/.gitignore
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/4.789107ms, OpTime=14.67601ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Findex.html?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [96d85865-a01e-0010-347d-965f17000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#3] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/index.html
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.976171ms, OpTime=14.641745ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fpublic%2Fvite.svg?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [58014f5e-c01e-004b-3b7d-96662c000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#7] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/public/vite.svg
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.290244ms, OpTime=12.281556ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fassets%2Freact.svg?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5dbfaeb-c01e-0074-087d-96ae8f000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#13] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/assets/react.svg
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/5.07877ms, OpTime=15.442217ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Feslint.config.js?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [cc5cab60-901e-0056-767d-966b90000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#2] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/eslint.config.js
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/2.99477ms, OpTime=11.179749ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fvite.config.js?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [b2fc10df-401e-006a-767d-964257000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#6] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/vite.config.js
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/5.555855ms, OpTime=16.236447ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2FApp.css?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [dc1735f5-e01e-004c-227d-960a4f000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#8] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/App.css
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.662263ms, OpTime=10.971528ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fpackage.json?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [fae857b9-c01e-0006-7b7d-96a9c0000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#5] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/package.json
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.140633ms, OpTime=8.504187ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fpackage-lock.json?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [96d8586e-a01e-0010-3c7d-965f17000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#4] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/package-lock.json
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.836639ms, OpTime=9.0065ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fmain.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [a30f5733-801e-0038-027d-963ebf000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#11] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/main.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.145483ms, OpTime=8.533824ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FTaskList.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [58014f66-c01e-004b-417d-96662c000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#17] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/TaskList.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/5.124647ms, OpTime=11.264678ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2FApp.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [9f89176e-e01e-002e-5d7d-96c868000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#9] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/App.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.560411ms, OpTime=8.284996ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FButton.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [cc5cab68-901e-0056-7d7d-966b90000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#14] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/Button.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/5.327087ms, OpTime=10.81238ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FDashboard.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [af9d15c7-601e-0042-4e7d-9623ff000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#15] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/Dashboard.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/4.017218ms, OpTime=9.087392ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FNavbar.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [e5dbfaf3-c01e-0074-0f7d-96ae8f000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#16] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/Navbar.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/3.801313ms, OpTime=7.004243ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FUserList.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [fae857bd-c01e-0006-7f7d-96a9c0000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#19] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/UserList.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/5.092025ms, OpTime=10.474695ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fcomponents%2FTeamList.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [b2fc10e5-401e-006a-7c7d-964257000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#18] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/components/TeamList.jsx
+2026/02/05 08:58:33 ==> REQUEST/RESPONSE (Try=1/5.99011ms, OpTime=8.754317ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client%2Fsrc%2Fpages%2FHome.jsx?se=2026-02-05T09%3A08%3A29Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-05T08%3A57%3A29Z&sv=2025-05-05
+   X-Ms-Request-Id: [dc173603-e01e-004c-2d7d-960a4f000000]
+
+2026/02/05 08:58:33 INFO: [P#0-T#20] UPLOADSUCCESSFUL: https://devlmsstorage.blob.core.windows.net/ec400a77-541f-40f9-a8b9-3160dd07cf75/client/src/pages/Home.jsx
+2026/02/05 08:58:33 JobID=eb5f404e-5281-6241-794a-573ca7254849, Part#=0, TransfersDone=21 of 21
+2026/02/05 08:58:33 all parts of entire Job eb5f404e-5281-6241-794a-573ca7254849 successfully completed, cancelled or paused
+2026/02/05 08:58:33 is part of Job which 1 total number of parts done 
+2026/02/05 08:58:34 PERF: primary performance constraint is Unknown. States: X:  0, O:  0, M:  0, L:  0, R:  0, D:  0, W:  0, F:  0, B:  0, E:  0, T:  0, GRs: 32
+2026/02/05 08:58:34 100.0 %, 21 Done, 0 Failed, 0 Pending, 21 Total, 2-sec Throughput (Mb/s): 0.7227
+2026/02/05 08:58:34 
+
+Diagnostic stats:
+IOPS: 14
+End-to-end ms per request: 24
+Network Errors: 0.00%
+Server Busy: 0.00%
+
+Job eb5f404e-5281-6241-794a-573ca7254849 Summary
+Files Scanned at Source: 21
+Files Scanned at Destination: 21
+Elapsed Time (Minutes): 0.0334
+Number of Copy Transfers for Files: 21
+Number of Copy Transfers for Folder Properties: 0 
+Total Number of Copy Transfers: 21
+Number of Copy Transfers Completed: 21
+Number of Copy Transfers Failed: 0
+Number of Deletions at Destination: 0
+Number of Symbolic Links Skipped: 0
+Number of Special Files Skipped: 0
+Number of Hardlinks Converted: 0
+Total Number of Bytes Transferred: 180808
+Total Number of Bytes Enumerated: 180808
+Final Job Status: Completed
+
+2026/02/05 08:58:34 Closing Log
